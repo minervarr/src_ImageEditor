@@ -7,6 +7,6 @@
 [submodule "third_party/freetype"]
 	path = third_party/freetype
 	url = https://github.com/freetype/freetype.git
-[submodule "third_party/src_VkCanvasLbLaw"]
-	path = third_party/src_VkCanvasLbLaw
-	url = https://github.com/minervarr/src_VkCanvasLbLaw.git
+[submodule "third_party/src_VulkanCanvas"]
+	path = third_party/src_VulkanCanvas
+	url = https://github.com/minervarr/src_VulkanCanvas.git
